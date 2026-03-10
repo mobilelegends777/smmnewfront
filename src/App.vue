@@ -1,33 +1,53 @@
 <script setup lang="ts">
+import { ref, computed, onMounted, watch } from "vue";
+import { useRoute } from "vue-router";
 import Navbar from "./components/Navbar.vue";
-import Hero from "./components/Hero.vue";
-import Benefits from "./components/Benefits.vue";
-import Features from "./components/Features.vue";
-import Services from "./components/Services.vue";
-import HowItWorks from "./components/HowItWorks.vue";
-import Sponsors from "./components/Sponsors.vue";
-import Team from "./components/Team.vue";
-import Pricing from "./components/Pricing.vue";
-import Community from "./components/Community.vue";
-import Contact from "./components/Contact.vue";
-import FAQ from "./components/FAQ.vue";
-import Testimonials from "./components/Testimonials.vue";
-import Footer from "./components/Footer.vue";
+import GlobalHeader from "@/components/GlobalHeader.vue";
+import LoadingOverlay from "./components/LoadingOverlay.vue";
+import { useAuthStore } from "@/stores/auth";
+
+const route = useRoute();
+
+// Start with loading true
+const loading = ref(true);
+
+// Finish loading after a short delay (simulate pre-loading)
+// onMounted(() => setTimeout(() => (loading.value = false), 200));
+
+// Reactive header visibility
+const showNavbar = computed(() => route.meta.hideNavbar !== true);
+const showGlobalHeader = computed(() => route.meta.hideGlobalHeader !== true);
+import { useCartStore } from "@/stores/cart";
+
+const cartStore = useCartStore();
+const authStore = useAuthStore();
+
+onMounted(() => {
+  setTimeout(() => (loading.value = false), 200);
+});
+
+// 👇 WATCH LOGIN STATE
+watch(
+  () => authStore.user,
+  (user) => {
+    if (user) {
+      cartStore.fetchCartCount();
+    } else {
+      cartStore.cartCount = 0;
+    }
+  },
+  { immediate: true }
+);
 </script>
 
 <template>
-  <Navbar />
-  <Hero />
-  <Sponsors />
-  <Benefits />
-  <Features />
-  <Services />
-  <HowItWorks />
-  <Testimonials />
-  <Team />
-  <Community />
-  <Pricing />
-  <Contact />
-  <FAQ />
-  <Footer />
+  <!-- Always show loading overlay first -->
+  <LoadingOverlay :show="loading" />
+
+  <!-- Render app only when loading is finished -->
+  <div v-if="!loading">
+    <Navbar v-if="showNavbar" />
+    <GlobalHeader v-if="showGlobalHeader" />
+    <router-view />
+  </div>
 </template>

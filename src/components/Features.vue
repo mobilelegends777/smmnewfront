@@ -23,37 +23,37 @@ const featureList: FeaturesProps[] = [
     icon: "tabletSmartphone",
     title: "Mobile Friendly",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam, consectetur.",
+      "Ensure your content looks and performs perfectly on any device, giving your audience a seamless experience wherever they engage.",
   },
   {
     icon: "badgeCheck",
     title: "Social Proof",
     description:
-      "Lorem ipsum dolor sit amet consectetur. Natus consectetur, odio ea accusamus aperiam.",
+      "Showcase testimonials, reviews, and user engagement to build credibility and influence potential customers through social validation.",
   },
   {
     icon: "goal",
     title: "Targeted Content",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. odio ea accusamus aperiam.",
+      "Deliver the right message to the right audience with tailored content that resonates and drives meaningful interactions.",
   },
   {
     icon: "pictureInPicture",
     title: "Strong Visuals",
     description:
-      "Lorem elit. A odio velit cum aliquam. Natus consectetur dolores, odio ea accusamus aperiam.",
+      "Use eye-catching images, videos, and graphics to capture attention and make your brand stand out in crowded social feeds.",
   },
   {
     icon: "mousePointerClick",
     title: "Clear CTA",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing. odio ea accusamus consectetur.",
+      "Guide your audience toward action with compelling and straightforward calls-to-action that drive clicks and conversions.",
   },
   {
     icon: "newspaper",
     title: "Clear Headline",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur.",
+      "Craft headlines that immediately convey value and spark interest, encouraging users to engage with your content.",
   },
 ];
 

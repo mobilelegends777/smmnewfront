@@ -11,32 +11,32 @@ interface HowItWorksProps {
 
 const HowItWorksList: HowItWorksProps[] = [
   {
-    badgeTitle: "Contribute",
-    title: "Make a Difference with Every Contribution",
+    badgeTitle: "Start",
+    title: "Register & Login",
     description:
-      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatem fugiat, quasi sint reiciendis quidem iure.",
+      "Sign up for an account quickly and securely, giving you access to all SMMBoostingPH tools and features to start managing campaigns immediately.",
     image: "roboto.png",
   },
   {
-    badgeTitle: "Discover",
-    title: "Create an Impact with Every Choice",
+    badgeTitle: "Top Up",
+    title: "Add Funds to Your Account",
     description:
-      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatem fugiat, sint reiciendis quidem iure veritatis optio facere tenetur.",
+      "Keep your Account running smoothly by topping up. Choose payment Method and add funds securely and boost your Social Media Accounts and maximize your social media impact.",
     image: "runner.png",
   },
   {
-    badgeTitle: "Innovate",
-    title: "Make Every Action Count",
+    badgeTitle: "Discover",
+    title: "Plan Your Campaigns",
     description:
-      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatem fugiat, odit similique quasi sint.",
-    image: "pacheco.png",
+      "Set your goals, choose target audiences, and design campaigns that maximize reach, engagement, and brand visibility.",
+    image: "runner.png",
   },
   {
-    badgeTitle: "Collaborate",
-    title: "Tackle this challenge together",
+    badgeTitle: "Results",
+    title: "Make Every Penny Count",
     description:
-      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatem fugiat, quasi sint reiciendis quidem iure.",
-    image: "gamestation.png",
+      "Monitor your campaign performance in real-time. See how your funds and efforts translate into reach, engagement, and conversions, and make data-driven improvements.",
+    image: "pacheco.png",
   },
 ];
 </script>

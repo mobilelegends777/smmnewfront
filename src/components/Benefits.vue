@@ -21,25 +21,25 @@ const benefitList: BenefitsProps[] = [
     icon: "blocks",
     title: "Build Brand Trust",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur dolores.",
+      "Engage your audience consistently on social media to create meaningful interactions that strengthen credibility and long-term trust for your brand.",
   },
   {
     icon: "lineChart",
-    title: "More Leads",
+    title: "Generate More Leads",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam, natus consectetur.",
+      "Leverage targeted social campaigns to attract potential customers, increase inquiries, and grow your sales pipeline efficiently.",
   },
   {
     icon: "wallet",
-    title: "Higher Conversions",
+    title: "Boost Conversions",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus consectetur. A odio velit cum aliquam",
+      "Turn followers into paying customers with optimized campaigns, compelling content, and strategic calls-to-action.",
   },
   {
     icon: "sparkle",
     title: "Test Marketing Ideas",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur dolores.",
+      "Experiment with different strategies, creatives, and messaging on social media to find what resonates best with your audience.",
   },
 ];
 
@@ -74,9 +74,7 @@ const iconMap: Record<
           Your Shortcut to Success
         </h2>
         <p class="text-xl text-muted-foreground mb-8">
-          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Non ducimus
-          reprehenderit architecto rerum similique facere odit deleniti
-          necessitatibus quo quae.
+          In today’s digital world, social media marketing is the fastest way to connect with your audience, amplify your brand, and drive real results. Let us guide you every step of the way — your shortcut to success.
         </p>
       </div>
 
